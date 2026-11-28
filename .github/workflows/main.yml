@@ -1,9 +1,9 @@
 name: Daily Gold Options Update
 
 on:
-  workflow_dispatch: # للتشغيل اليدوي
+  workflow_dispatch:
   schedule:
-    - cron: '0 5 * * 1-5' # يعمل تلقائياً أيام الأسبوع الساعة 5 صباحاً UTC
+    - cron: '0 5 * * 1-5'
 
 jobs:
   run-update:
